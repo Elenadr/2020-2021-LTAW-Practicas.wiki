@@ -2,8 +2,8 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 
 # Índice de contenidos 
 * [Detalles Personales](#detalles-personales)  
-    * [Proyectos](proyectos)
-    * [Más sobre mí](más-sobre-mí)
+    * [Proyectos](#proyectos)
+    * [Más sobre mí](#más-sobre-mí)
 * [Detalles Técnicos](#detalles-técnicos)  
     * [Mi equipo](#macbook-air-13-inch-2017)
 * [Autor](#autor)
