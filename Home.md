@@ -1,7 +1,21 @@
 Welcome to the 2020-2021-LTAW-Practicas wiki!  
 
-# Indice de contenidos 
-# CV
+# Índice de contenidos 
+# Detalles personales
+¡Hola!  Bienvenid@ a mí primera wiki. Soy Elena, aunque algunos me conocen como [Hermione](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html). Este 2021, sigo aprendiendo y desarrollando proyectos en github, esta vez en la asignatura de LTAW, aunque de nuevo con [Obijuan](https://github.com/Obijuan).  
+En lo referente a mis proyectos, si te interesa, puedes echar un vistazo a mi cuenta de github, [Elenadr](https://github.com/Elenadr), donde están algunos de mis trabajos, mágicos y no mágicos. Aunque te sugiero, que si tienes que hacer alguna cuenta, pruebes la [Wizard's Calculator](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P2/calc.html), si sencillamente te apetece un rato de juegos, yo que tú me animaría a apuntarme a la [Quidditch's Cup](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P3/pong.html).  
+Si lo que te apetece es trastear con audio,imagen y video, tengo dos sugerencias. La primera es [Television for magicians](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P4/video.html). La segunda sugerencia, es que te pases por el [Magic Laboratory](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P5/filter.html) y esta visita, es totalmente obligada. Creo que no te vas a sentir para nada defraudado.  
+
+
+En cuanto a mí, tengo 25 años, sigo sufriendo y amando la ingeniería, aunque intento mostrar la pasión que siento, cada día más hacia esta profesión. Cada vez tengo más ganas de aprender de los millones de mundos tecnológicos que voy descubriendo.  
+Me encanta la cocina, (tengo un pequeño proyecto en instagram, [@loroscook](https://www.instagram.com/loroscook/)), la cerveza, los universos de fantasía, la lectura, los animales, sobretodo los perros y trastear en el ordenador, en el móvil, con el hardware de un dispositivo que no funciona...
+
+Si quieres contactar conmigo, en mi perfil de [github](https://github.com/Elenadr) tienes varias vías.
+Nos leemos en las redes. :)
+Hasta entonces...
+Travesura realizada
+
 # Descripción técnica del equipo
+
 # Enlaces
 # Licencia
