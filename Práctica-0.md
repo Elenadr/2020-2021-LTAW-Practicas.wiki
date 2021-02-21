@@ -1,4 +1,20 @@
 # **Harry Potter y Markdown**
+Esta es la toma de contacto con Markdown, se hizo en un primer momento en Visual Studio Code, en un archivo md, pero tras aprender a hacer la documentación en las wikis, se ha decidido trasladar a esta nueva localización, para hacerla más divertida hemos aventurado a Harry, Ron, Hermione y los gemelos.
+# Capítulos
+* [El contenido de Markdown](#el-contenido-de-markdown)
+* [Las listas de Markdown](#las-listas-de-markdown)
+   * [Libros que tienen que buscar Ron y Harry](#libros-que-tienen-que-buscar-ron-y-harry)
+   * [Lista de cosas que hacer de Hermione](#lista-de-cosas-que-hacer-de-hermione)
+* [Resaltando lo relevante](#resaltando-lo-relevante)
+* [Código de Utilidad](#código-de-utilidad)
+* [Enlazando documentación](#enlazando-documentación)
+   * [Enlaces de Hosgmeade](#enlaces-de-hosgmeade)
+   * [Enlaces de Hogwarts](#enlaces-de-hogwarts)
+* [Imágenes de los pasadizos](#imagenes-de-los-pasadizos)
+* [Citas](#citas)
+* [Tablas](#tablas)
+* [Fin](#fin)
+
 
 ## El contenido de Markdown
 Harry, Ron, Hermione, Fred y George salieron por el vestíbulo; los gemelos iban hablando de cómo podían estructurar y mejorar el mapa del merodeador utiilizando **Markdown**.  
