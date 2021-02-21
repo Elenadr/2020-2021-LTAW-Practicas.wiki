@@ -46,7 +46,7 @@ En cuanto al equipo que estamos utilizando:
    * macOS Catalina
    * Versión 10.15.7
 # Autor
-* [Elenadr](https://github.com/Elenadr)
+* [Elena del Río](https://github.com/Elenadr)
 # Páginas de interés
 * [Harry Potter](https://harrypotter.fandom.com)
 * [Apple](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
