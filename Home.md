@@ -3,7 +3,7 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 # Índice de contenidos 
 * [Detalles Personales](#detalles-personales)  
 * [Descripción técnica del equipo](#descripción-técnica-del-equipo)  
-Enlaces  
+* [Enlaces](#enlaces)  
 Licencia
 
 # Detalles personales
@@ -46,5 +46,6 @@ En cuanto al equipo que estamos utilizando:
    * Versión 10.15.7
 
 # Enlaces
-* https://harrypotter.fandom.com/es/wiki/Varita_de_Hermione_Granger
+* https://harrypotter.fandom.com
+* https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR
 # Licencia
