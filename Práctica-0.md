@@ -1,3 +1,5 @@
+https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/portadap00.png  
+
 # **Harry Potter y Markdown**
 Esta es la toma de contacto con Markdown, se hizo en un primer momento en Visual Studio Code, en un archivo md, pero tras aprender a hacer la documentación en las wikis, se ha decidido trasladar a esta nueva localización, para hacerla más divertida hemos aventurado a Harry, Ron, Hermione y los gemelos.
 # Capítulos
