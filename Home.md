@@ -29,25 +29,24 @@ La varita de Hermione Granger, esta hecha de vid, con núcleo de fibra de coraz�
 En cuanto al equipo que estamos utilizando:  
 
 
-**MacBook Air (13-inch, 2017)**  
+## **MacBook Air (13-inch, 2017)**  
 
-**Procesador**  
+* **Procesador**  
    * 1,8 GHz Intel Core i5 de doble núcleo
 
-**Memoria**   
+* **Memoria**   
    * 8 GB 1600 MHz DDR3
 
-**Pantalla** 
+* **Pantalla** 
    * Pantalla widescreen brillante de 13.3 pulgadas retroiluminada por LED
    * Resolución 1440 x 900
    * Gráficos Intel HD Graphics 6000 1536 MB
 
-**Sistema operativo** 
+* **Sistema operativo** 
    * macOS Catalina
    * Versión 10.15.7
 
-# Enlaces
-  * Fuentes de información y páginas de interés
+# Páginas de interés
     * [Información Mágica](https://harrypotter.fandom.com)
     * [Información Técnica](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
 # Licencia
