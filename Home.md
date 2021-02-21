@@ -15,7 +15,21 @@ Nos leemos en las redes. :)
 Hasta entonces...
 Travesura realizada
 
-# Descripción técnica del equipo
+# Descripción técnica del equipo  
+
+La varita de Hermione Granger, esta hecha de vid, con núcleo de fibra de corazón de dragón y de longitud 27,3 cm, es flexible, el fabricante es Ollivander.  
+
+
+En cuanto al equipo que estamos utilizando:  
+
+
+**MacBook Air (13-inch, 2017)**  
+**Procesador:** 1,8 GHz Intel Core i5 de doble núcleo  
+**Memoria:** 8 GB 1600 MHz DDR3  
+**Pantalla:** LCD 13,3 pulgadas (1440 x 900)  
+**Gráficos:** Intel HD Graphics 6000 1536 MB  
+**Sistema operativo:** macOS Catalina
+
 
 # Enlaces
 # Licencia
