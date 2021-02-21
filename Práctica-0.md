@@ -13,7 +13,7 @@ Esta es la toma de contacto con Markdown, se hizo en un primer momento en Visual
 * [Imágenes de los pasadizos](#imagenes-de-los-pasadizos)
 * [Citas](#citas)
 * [Tablas](#tablas)
-* [Fin](#fin)
+* [Fin](#travesura-realizada)
 
 
 ## El contenido de Markdown
