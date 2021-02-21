@@ -47,6 +47,6 @@ En cuanto al equipo que estamos utilizando:
    * Versión 10.15.7
 
 # Páginas de interés
-* [Información Mágica](https://harrypotter.fandom.com)
-* [Información Técnica](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
+* [Harry Potter](https://harrypotter.fandom.com)
+* [Apple](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
 # Licencia
