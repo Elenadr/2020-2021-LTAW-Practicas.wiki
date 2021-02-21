@@ -46,4 +46,5 @@ En cuanto al equipo que estamos utilizando:
    * Versión 10.15.7
 
 # Enlaces
+* https://harrypotter.fandom.com/es/wiki/Varita_de_Hermione_Granger
 # Licencia
