@@ -1,6 +1,11 @@
 Welcome to the 2020-2021-LTAW-Practicas wiki!  
 
 # Índice de contenidos 
+* [Detalles Personales](#detalles-personales)  
+* [Descripción técnica del equipo](#descripción-técnica-del-equipo)  
+Enlaces  
+Licencia
+
 # Detalles personales
 ¡Hola!  Bienvenid@ a mí primera wiki. Soy Elena, aunque algunos me conocen como [Hermione](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html). Este 2021, sigo aprendiendo y desarrollando proyectos en github, esta vez en la asignatura de LTAW, aunque de nuevo con [Obijuan](https://github.com/Obijuan).  
 En lo referente a mis proyectos, si te interesa, puedes echar un vistazo a mi cuenta de github, [Elenadr](https://github.com/Elenadr), donde están algunos de mis trabajos, mágicos y no mágicos. Aunque te sugiero, que si tienes que hacer alguna cuenta, pruebes la [Wizard's Calculator](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P2/calc.html), si sencillamente te apetece un rato de juegos, yo que tú me animaría a apuntarme a la [Quidditch's Cup](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P3/pong.html).  
