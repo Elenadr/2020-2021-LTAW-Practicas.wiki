@@ -20,7 +20,7 @@ Si lo que te apetece es trastear con audio,imagen y video, tengo dos sugerencias
 
 ## Más sobre mí
 En cuanto a mí, tengo 25 años, sigo sufriendo y amando la ingeniería, aunque intento mostrar la pasión que siento, cada día más hacia esta profesión. Cada vez tengo más ganas de aprender de los millones de mundos tecnológicos que voy descubriendo.  
-Me encanta la cocina, (tengo un pequeño proyecto en instagram, [@loroscook](https://www.instagram.com/loroscook/)), la cerveza, los universos de fantasía, la lectura, los animales, sobretodo los perros y trastear en el ordenador, en el móvil, con el hardware de un dispositivo que no funciona...
+Me encanta la cocina, (tengo un pequeño proyecto en instagram, [@loroscook](https://www.instagram.com/loroscook/)), la cerveza, los universos de fantasía, la lectura, los animales, sobretodo los perros y trastear, trastear e investigar con todo, con en el ordenador, con en el móvil, con el hardware de un dispositivo que no funciona...
 
 Si quieres contactar conmigo, en mi perfil de [github](https://github.com/Elenadr) tienes varias vías.
 Nos leemos en las redes. :)
