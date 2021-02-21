@@ -2,7 +2,8 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 
 # Índice de contenidos 
 * [Detalles Personales](#detalles-personales)  
-* [Descripción técnica del equipo](#descripción-técnica-del-equipo)  
+* [Descripción técnica del equipo](#descripción-técnica-del-equipo) 
+ * [Mi equipo](#macbook-air-13-inch-2017)
 * [Enlaces](#enlaces)  
 Licencia
 
