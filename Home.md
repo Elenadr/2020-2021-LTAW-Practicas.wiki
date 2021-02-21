@@ -24,12 +24,21 @@ En cuanto al equipo que estamos utilizando:
 
 
 **MacBook Air (13-inch, 2017)**  
-**Procesador:** 1,8 GHz Intel Core i5 de doble núcleo  
-**Memoria:** 8 GB 1600 MHz DDR3  
-**Pantalla:** LCD 13,3 pulgadas (1440 x 900)  
-**Gráficos:** Intel HD Graphics 6000 1536 MB  
-**Sistema operativo:** macOS Catalina
 
+**Procesador**  
+   * 1,8 GHz Intel Core i5 de doble núcleo
+
+**Memoria**   
+   * 8 GB 1600 MHz DDR3
+
+**Pantalla** 
+   * Pantalla widescreen brillante de 13.3 pulgadas retroiluminada por LED
+   * Resolución 1440 x 900
+   * Gráficos Intel HD Graphics 6000 1536 MB
+
+**Sistema operativo** 
+   * macOS Catalina
+   * Versión 10.15.7
 
 # Enlaces
 # Licencia
