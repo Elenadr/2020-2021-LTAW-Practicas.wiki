@@ -22,7 +22,7 @@ Si lo que te apetece es trastear con audio,imagen y video, tengo dos sugerencias
 En cuanto a mí, tengo 25 años, sigo sufriendo y amando la ingeniería, aunque intento mostrar la pasión que siento, cada día más hacia esta profesión. Cada vez tengo más ganas de aprender de los millones de mundos tecnológicos que voy descubriendo.  
 Me encanta la cocina, (tengo un pequeño proyecto en instagram, [@loroscook](https://www.instagram.com/loroscook/)), la cerveza, los universos de fantasía, la lectura, trastear, trastear e investigar con todo, con en el ordenador, con en el móvil, con el hardware de un dispositivo que no funciona, y los animales, sobretodo los perros, tengo una pequeña perrita, que se llama Trufa, y a veces parece que me entiende, si no me crees, te lo demuestro ↓  
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/2.png)
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P0/wiki/2.png?raw=true)
 
 Si quieres contactar conmigo, en mi perfil de [github](https://github.com/Elenadr) tienes varias vías.
 Nos leemos en las redes. :)
