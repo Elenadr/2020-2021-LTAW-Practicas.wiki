@@ -4,6 +4,7 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 * [Detalles Personales](#detalles-personales)  
 * [Detalles Técnicos](#detalles-técnicos)  
     * [Mi equipo](#macbook-air-13-inch-2017)
+* [Autor](#autor)
 * [Páginas de interés](#páginas-de-interés)  
 * [Licencia](#licencia)
 
@@ -46,7 +47,7 @@ En cuanto al equipo que estamos utilizando:
    * macOS Catalina
    * Versión 10.15.7
 # Autor
-* [Elena del Río](https://github.com/Elenadr)
+* [Elena María del Río](https://github.com/Elenadr)
 # Páginas de interés
 * [Harry Potter](https://harrypotter.fandom.com)
 * [Apple](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
