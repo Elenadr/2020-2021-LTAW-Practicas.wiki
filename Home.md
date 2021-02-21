@@ -4,8 +4,8 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 * [Detalles Personales](#detalles-personales)  
 * [Detalles Técnicos](#detalles-técnicos)  
     * [Mi equipo](#macbook-air-13-inch-2017)
-* [Enlaces](#enlaces)  
-Licencia
+* [Páginas de interés](#páginas_de_interés)  
+* [Licencia](#licencia)
 
 # Detalles personales
 ¡Hola!  Bienvenid@ a mí primera wiki. Soy Elena, aunque algunos me conocen como [Hermione](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html). Este 2021, sigo aprendiendo y desarrollando proyectos en github, esta vez en la asignatura de LTAW, aunque de nuevo con [Obijuan](https://github.com/Obijuan).  
