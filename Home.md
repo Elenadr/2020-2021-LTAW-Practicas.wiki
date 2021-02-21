@@ -2,8 +2,8 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
 
 # Índice de contenidos 
 * [Detalles Personales](#detalles-personales)  
-* [Descripción técnica del equipo](#descripción-técnica-del-equipo) 
- * [Mi equipo](#macbook-air-13-inch-2017)
+* [Detalles Técnicos](#detalles-técnicos)  
+    * [Mi equipo](#macbook-air-13-inch-2017)
 * [Enlaces](#enlaces)  
 Licencia
 
@@ -21,7 +21,7 @@ Nos leemos en las redes. :)
 Hasta entonces...
 Travesura realizada
 
-# Descripción técnica del equipo  
+# Descripción técnicos 
 
 La varita de Hermione Granger, esta hecha de vid, con núcleo de fibra de corazón de dragón y de longitud 27,3 cm, es flexible, el fabricante es Ollivander.  
 
