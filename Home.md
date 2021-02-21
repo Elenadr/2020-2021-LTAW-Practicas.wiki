@@ -29,10 +29,10 @@ Travesura realizada
 
 # Detalles técnicos 
 
-La varita de Hermione Granger, esta hecha de vid, con núcleo de fibra de corazón de dragón y de longitud 27,3 cm, es flexible, el fabricante es Ollivander.  
+La varita de Hermione Granger, esta hecha de vid, con núcleo de fibra de corazón de dragón y de longitud 27,3 cm, es flexible, fabricada por Ollivander.  
 
 
-En cuanto al equipo que estamos utilizando:  
+En cuanto al equipo que estamos utilizando...  
 
 
 ## **MacBook Air (13-inch, 2017)**  
