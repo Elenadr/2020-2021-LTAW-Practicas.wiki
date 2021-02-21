@@ -24,10 +24,13 @@ Me encanta la cocina, (tengo un pequeño proyecto en instagram, [@loroscook](htt
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P0/wiki/2.png?raw=true)
 
-Si quieres contactar conmigo, en mi perfil de [github](https://github.com/Elenadr) tienes varias vías.
+
+Si quieres contactar conmigo, en mi perfil de [github](https://github.com/Elenadr) tienes varias vías.  
+
 Nos leemos en las redes. :)
-Hasta entonces...
-Travesura realizada
+Hasta entonces...  
+
+>*Travesura realizada*
 
 # Detalles técnicos 
 
@@ -52,7 +55,13 @@ En cuanto al equipo que estamos utilizando...
 
 * **Sistema operativo** 
    * macOS Catalina
-   * Versión 10.15.7
+   * Versión 10.15.7  
+
+| Cámara | Audio | Teclado |
+| ---------- | ---------- | ---------- |
+| Facetime | Bocinas estéreo | Sensor luz |
+| HD 720p   | Dos micrófonos  | 79 teclas |
+
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
 # Páginas de interés
