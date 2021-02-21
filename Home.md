@@ -1,4 +1,3 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!  
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/portada2home.png)
 
 # Índice de contenidos 
