@@ -14,6 +14,8 @@ Esta es la toma de contacto con Markdown, se hizo en un primer momento en Visual
 * [Citas](#citas)
 * [Tablas](#tablas)
 * [Fin](#travesura-realizada)
+* [Autor](#autor)
+* [Licencia](#licencia)
 
 
 ## El contenido de Markdown
@@ -122,3 +124,8 @@ Y por último una tabla con las zonas que no aparecían en el antiguo mapa porqu
 Con todo esto, creo que Hermione y los chicos tienen suficiene para aventurarse en Markdown. Seguro que el nuevo mapa de merodeador queda fetén, aunque de algún lío estando estos chicos involucrados no estan exentos. Y a saben,los espacios son muy traicioneros. Continuaremos en nuevos capítulos, hasta entonces, ya saben:
 
 # _**Travesura realizada**_
+
+# Autor
+* [Elena María del Río](https://github.com/Elenadr)
+# Licencia
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />Este obra está bajo una <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">licencia de Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional</a>.  
