@@ -53,3 +53,5 @@ En cuanto al equipo que estamos utilizando:
 * [Apple](https://support.apple.com/kb/SP753?viewlocale=es_LAMR&locale=fr_FR)
 * [My Teaching Urjc](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L2:-Practica-0_2)
 # Licencia
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/Reconocimiento-CompartirIgual.png)
