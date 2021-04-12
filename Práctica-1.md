@@ -17,7 +17,7 @@
 ## Parte técnica
 ## ¿Cómo se hizo?
 ### Servidor Web
-# Manual de usuari
+# Manual de usuario
 ## ¿Cómo lo pruebo?
 # Mejoras
 ## Front
