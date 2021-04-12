@@ -4,19 +4,15 @@
 * [Documentación Técnica](#documentación-técnica)  
     * [Parte técnica](#parte-técnica)
     * [¿Cómo se hizo?](#¿como-se-hizo?)
-     
         * [Servidor Web](#servidor-web)
- 
 * [Manual de usuario](#manual-de-usuario)  
     * [Puesta en Marcha](#puesta-en-marcha)
 * [Mejoras](#mejoras)
-    *[Front](#front)
-    *[Back](#back)
-
+    * [Front](#front)
+    * [Back](#back)
 * [Autor](#autor)
 * [Páginas de interés](#páginas-de-interés)  
 * [Licencia](#licencia)
-
 # Documentación técnica
 ## Parte técnica
 ## ¿Cómo se hizo?
