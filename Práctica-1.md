@@ -3,10 +3,10 @@
 # Índice de contenidos 
 * [Documentación Técnica](#documentación-técnica)  
     * [Parte técnica](#parte-técnica)
-    * [¿Cómo se hizo?](#¿como-se-hizo?)
+    * [¿Cómo se hizo?](#cómo-se-hizo)
         * [Servidor Web](#servidor-web)
 * [Manual de usuario](#manual-de-usuario)  
-    * [¿Cómo lo pruebo?](#¿como-lo-pruebo?)
+    * [¿Cómo lo pruebo?](#como-lo-pruebo)
 * [Mejoras](#mejoras)
     * [Front](#front)
     * [Back](#back)
