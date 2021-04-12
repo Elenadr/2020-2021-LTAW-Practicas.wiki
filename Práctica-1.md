@@ -6,7 +6,7 @@
     * [¿Cómo se hizo?](#¿como-se-hizo?)
         * [Servidor Web](#servidor-web)
 * [Manual de usuario](#manual-de-usuario)  
-    * [Puesta en Marcha](#puesta-en-marcha)
+    * [¿Cómo lo pruebo?](#¿como-lo-pruebo?)
 * [Mejoras](#mejoras)
     * [Front](#front)
     * [Back](#back)
@@ -17,6 +17,11 @@
 ## Parte técnica
 ## ¿Cómo se hizo?
 ### Servidor Web
+# Manual de usuari
+## ¿Cómo lo pruebo?
+# Mejoras
+## Front
+## Back
 
 Crear una aplicación web que sea una tienda on-line. Deberás crear tanto el servidor web (back-end) como la presentación al usuario (front-end). Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P1. La documentación no tiene que ser muy extensa, pero debe permitir que otro ingeniero entieda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas
 
