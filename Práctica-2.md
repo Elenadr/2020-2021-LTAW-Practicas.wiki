@@ -1,1 +1,1 @@
-[]!(https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P2/wiki/p2.png)
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P2/wiki/p2.png)
