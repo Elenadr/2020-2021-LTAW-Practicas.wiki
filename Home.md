@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/portada2home.png)
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/P0-0.png)
 
 # Índice de contenidos 
 * [Detalles Personales](#detalles-personales)  
