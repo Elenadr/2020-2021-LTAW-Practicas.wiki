@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/p0-1.png)  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P0/wiki/p0_1.png)  
 
 # **Harry Potter y Markdown**
 Esta es la toma de contacto con Markdown, se hizo en un primer momento en Visual Studio Code, en un archivo md, pero tras aprender a hacer la documentación en las wikis, se ha decidido trasladar a esta nueva localización, para hacerla más divertida hemos aventurado a Harry, Ron, Hermione y los gemelos.
