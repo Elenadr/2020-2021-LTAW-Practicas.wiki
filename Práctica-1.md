@@ -30,7 +30,8 @@ Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Pr
 3. Estamos casi, ahora, abre un terminal, y metete en la carpeta tienda y una vez dentro ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
  * cd Downloads
  * cd Tienda
- * node tienda.js
+ * node tienda.js  
+
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)
 En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces primero deberas cambiar el downloads por desktop, y el resto de comandos seran iguales.
 
