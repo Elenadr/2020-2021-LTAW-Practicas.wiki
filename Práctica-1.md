@@ -3,23 +3,22 @@
 # Índice de contenidos 
 * [Documentación Técnica](#documentación-técnica)  
     * [Parte técnica](#parte-técnica)
-    * [¿Cómo se hizo?](#cómo-se-hizo)
-        * [Servidor Web](#servidor-web)
+       * [Front-end](#front-end)
+       * [Back-end](#back-end)
 * [Manual de usuario](#manual-de-usuario)  
     * [¿Cómo lo pruebo?](#como-lo-pruebo)
-
 * [Mejoras](#mejoras)
-    * [Front](#front)
-    * [Back](#back)
 * [Autor](#autor)
 * [Páginas de interés](#páginas-de-interés)  
 * [Licencia](#licencia)
 # Documentación técnica
 ## Parte técnica
-## ¿Cómo se hizo?
-### Servidor Web
+### Front-end
+### Back-end
 # Manual de usuario
 ## ¿Cómo lo pruebo?
+Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
+
 1. Lo primero que tienes que hacer para disfrutar es descargar los archivos para ello tenemos dos opciones: 
 
      *  La primera es la más sencilla, te he preparado un enlace para que te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
@@ -34,10 +33,11 @@ Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Pr
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
 
-En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces primero deberas cambiar el downloads por desktop, y el resto de comandos seran iguales.
+En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces deberas cambiar el downloads por desktop, el resto de comandos seran iguales.
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
-5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos. 
+5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos.   
+
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/main.png)
 
 # Mejoras
