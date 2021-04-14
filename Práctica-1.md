@@ -12,10 +12,9 @@
 * [Licencia](#licencia)
 # Documentación técnica
 ## Front-end
-En cuanto al front, nos hemos ayudado de las herramientas aprendidas en CSAI, hemos creado varias páginas html, con sus correspondientes documentos de estilo en css. En cuanto al front, importante observar el fondo de la web, que está en movimiento, esto lo hemos hecho con ayuda de Javascript
-## Parte técnica
-### Front-end
-### Back-end
+En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se han creado varias páginas html, con sus correspondientes documentos de estilo en css. Importante observar el fondo de la web, que está en movimiento, se ha realizado con ayuda de Javascript.
+
+## Back-end
 # Manual de usuario
 ## ¿Cómo lo pruebo?
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
