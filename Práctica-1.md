@@ -25,7 +25,16 @@
      *  La primera es la más sencilla, te he preparado un enlace para que te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
 
      * Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habtual, te dejo el camino tedioso pero igualmente funcional.
-Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte la carpeta **Tienda** y todo su contenido.
+Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte la carpeta **Tienda** y todo su contenido, puedes descargarte el resto de carpetas, pero no es necesario, solo necesitamos la carpeta Tienda.
+2. Una vez que tengas la carpeta descargada, hay que descomprimirla.
+3. Estamos casi, ahora, abre un terminal, y metete en la carpeta tienda y una vez dentro ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
+ * cd Downloads
+ * cd Tienda
+ * node tienda.js
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)
+En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces primero deberas cambiar el downloads por desktop, y el resto de comandos seran iguales.
+
+
 
 # Mejoras
 ## Front
