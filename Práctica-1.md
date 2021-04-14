@@ -21,10 +21,11 @@
 # Manual de usuario
 ## ¿Cómo lo pruebo?
 Lo primero que tienes que hacer para disfrutar es descargar los archivos para ello tenemos dos opciones: 
-1. La primera es la más sencilla, te he preparado un enlace para que  te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
 
-2. Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habtual, te dejo el camino tedioso pero igualmente funcional.
-Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte la carpeta tienda y todo su contenido.
+*  La primera es la más sencilla, te he preparado un enlace para que te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
+
+* Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habtual, te dejo el camino tedioso pero igualmente funcional.
+Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte la carpeta Tienda y todo su contenido.
 
 # Mejoras
 ## Front
