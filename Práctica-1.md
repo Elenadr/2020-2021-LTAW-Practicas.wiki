@@ -35,9 +35,10 @@ Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Pr
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
 
 En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces primero deberas cambiar el downloads por desktop, y el resto de comandos seran iguales.
-4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe la siguiente url:  
+4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
-
+5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos. 
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/main.png)
 
 # Mejoras
 ## Front
