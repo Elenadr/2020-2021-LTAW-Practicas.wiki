@@ -40,20 +40,27 @@ En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta,
 > 127.0.0.1:9000/
 5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos.   
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)  
+
 6. Lo suyo es que te pierdas por la web y explores por tu cuenta (¡Para eso está!), cualquier botón puede llevarte a algún lado, recuerda que somos magos, pero te voy a enseñar un poco lo básico.  
 
-  6.1 Puedes acceder a las tiendas desde la pantalla principal, ver los articulos, y regresar siempre a Home, dando a la casita.  
+       6.1 Puedes acceder a las tiendas desde la pantalla principal, ver los articulos, y regresar siempre a Home, dando a la casita.  
+
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ollivander.gif?raw=true)  
 
   
-6.2 Desde cada artículo tienes un botón back, que te lleva a la subtienda y no a home.  
+       6.2 Desde cada artículo tienes un botón back, que te lleva a la subtienda y no a home.  
 
  ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/quidditc.gif?raw=true)  
 
 
-  6.3 Si intentas añadir al carrito o buscar un artículo te lleva a la página de error.  
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/honeyduke.gif?raw=true)
+       6.3 Si intentas añadir al carrito o buscar un artículo te lleva a la página de error.  
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/honeyduke.gif)  
+
+¡Disfruta de nuestra tienda!  
+
+Travesura realizada.
 
 
 # Mejoras
