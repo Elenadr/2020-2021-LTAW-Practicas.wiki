@@ -2,9 +2,8 @@
 
 # Índice de contenidos 
 * [Documentación Técnica](#documentación-técnica)  
-    * [Parte técnica](#parte-técnica)
-       * [Front-end](#front-end)
-       * [Back-end](#back-end)
+    * [Front-end](#front-end)
+    * [Back-end](#back-end)
 * [Manual de usuario](#manual-de-usuario)  
     * [¿Cómo lo pruebo?](#como-lo-pruebo)
 * [Mejoras](#mejoras)
@@ -12,6 +11,8 @@
 * [Páginas de interés](#páginas-de-interés)  
 * [Licencia](#licencia)
 # Documentación técnica
+## Front-end
+En cuanto al front, nos hemos ayudado de las herramientas aprendidas en CSAI, hemos creado varias páginas html, con sus correspondientes documentos de estilo en css. En cuanto al front, importante observar el fondo de la web, que está en movimiento, esto lo hemos hecho con ayuda de Javascript
 ## Parte técnica
 ### Front-end
 ### Back-end
@@ -38,7 +39,7 @@ En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta,
 > 127.0.0.1:9000/
 5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos.   
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/main.png)
+![]
 
 # Mejoras
 ## Front
