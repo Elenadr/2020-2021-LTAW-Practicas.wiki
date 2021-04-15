@@ -16,6 +16,7 @@ En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI
 
 ## Back-end
 # Manual de usuario
+
 ## ¿Cómo lo pruebo?
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
