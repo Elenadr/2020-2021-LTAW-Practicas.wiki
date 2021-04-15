@@ -5,7 +5,7 @@
     * [Front-end](#front-end)
     * [Back-end](#back-end)
 * [Manual de usuario](#manual-de-usuario)  
-    * [¿Cómo lo pruebo?](#como-lo-pruebo)
+    * [¿Cómo lo pruebo?](#cómo-lo-pruebo)
 * [Mejoras](#mejoras)
 * [Autor](#autor)
 * [Páginas de interés](#páginas-de-interés)  
