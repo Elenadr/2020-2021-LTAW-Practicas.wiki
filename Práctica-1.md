@@ -48,12 +48,12 @@ En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta,
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ollivander.gif?raw=true)  
 
   
-* 6.2 Desde cada artículo tienes un botón back, que te lleva a la subtienda y no a home.  
+ * Desde cada artículo tienes un botón back, que te lleva a la subtienda y no a home.  
 
  ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/quidditc.gif?raw=true)  
 
 
-* 6.3 Si intentas añadir al carrito o buscar un artículo te lleva a la página de error.  
+ * Si intentas añadir al carrito o buscar un artículo te lleva a la página de error.  
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/honeyduke.gif)  
 
