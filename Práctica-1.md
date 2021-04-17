@@ -21,8 +21,8 @@ Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a s
 
      *  La primera es la más sencilla, te he preparado un enlace para que te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
 
-     * Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habtual, te dejo el camino tedioso pero igualmente funcional.
-Dentro de mi repositorio de la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte la carpeta **Tienda** y todo su contenido, puedes descargarte el resto de carpetas, pero no es necesario, solo necesitamos la carpeta Tienda.
+     * Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habitual, te dejo el camino tedioso pero igualmente funcional.
+Dentro de mi repositorio en la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Tienda, las demás puedes borrarlas.
 2. Una vez que tengas la carpeta descargada, hay que descomprimirla.
 3. Estamos casi, ahora, abre un terminal, y metete en la carpeta tienda y una vez dentro ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
  * cd Downloads
@@ -63,13 +63,6 @@ Travesura realizada.
 ## Front
 ## Back
 
-Crear una aplicación web que sea una tienda on-line. Deberás crear tanto el servidor web (back-end) como la presentación al usuario (front-end). Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P1. La documentación no tiene que ser muy extensa, pero debe permitir que otro ingeniero entieda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas
-
-
-Servidor web
-
-El servidor web se debe implementar utilizando nodejs. Se deben utilizar explícitamente los módulos http y fs, además de todos aquellos que te resulten de interés (pero ninguno de alto nivel como Express). El servidor debe estar en la carpeta P1 con el nombre tienda.js. Las imágenes, css, javascript y resto de ficheros se pueden organizar como se quieran (Tú decides en qué carpetas deben estar). El servidor debe eschucar en el puerto 9000*. El servidor debe ser capaz de servir correctamente archivos html, css, javascript e imágenes. En caso de solicitarse algún recurso no disponible, debe generar una página html de error
-Front-end
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
