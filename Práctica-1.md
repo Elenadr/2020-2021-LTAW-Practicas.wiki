@@ -68,7 +68,8 @@ La primera es que, se solicite el recurso que se solicite, sí es erróneo, nos 
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/recurso_invalido.gif)  
 
-La segunda es la que se sugería en el enunciado, crear una página html al vuelo al escribir el recurso ls. De nuevo un gif clarificatorio donde se muestra su funcionamiento y tanto la salida por consola, como en la página web. Obviamente cuando se detiene el servidor, la página web no se encuentra.  
+La segunda es la que se sugería en el enunciado, crear una página html al vuelo al escribir el recurso ls. De nuevo un gif clarificatorio donde se muestra su funcionamiento y tanto la salida por consola, como en la página web. Obviamente cuando se detiene el servidor, la página web no se encuentra.    
+
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)
 
 # Autor
