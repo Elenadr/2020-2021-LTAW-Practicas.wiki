@@ -25,13 +25,10 @@ Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a s
 Dentro de mi repositorio en la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Tienda, las demás puedes borrarlas.
 2. Una vez que tengas la carpeta descargada, hay que descomprimirla.
 3. Estamos casi, ahora, abre un terminal, y metete en la carpeta tienda y una vez dentro ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
- * cd Downloads
- * cd Tienda
- * node tienda.js  
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
 
-En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta, como en el escritorio, entonces deberas cambiar el downloads por desktop, el resto de comandos seran iguales.  
+En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta.
 
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
