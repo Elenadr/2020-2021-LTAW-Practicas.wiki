@@ -5,7 +5,6 @@
     * [Front-end](#front-end)
     * [Back-end](#back-end)
 * [Manual de usuario](#manual-de-usuario)  
-    * [¿Cómo lo pruebo?](#cómo-lo-pruebo)
 * [Mejoras](#mejoras)
 * [Autor](#autor)
 * [Páginas de interés](#páginas-de-interés)  
@@ -16,8 +15,6 @@ En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI
 
 ## Back-end
 # Manual de usuario
-
-## ¿Cómo lo pruebo?
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
 1. Lo primero que tienes que hacer para disfrutar es descargar los archivos para ello tenemos dos opciones: 
@@ -58,10 +55,9 @@ En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta,
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/honeyduke.gif)  
 
-¡Disfruta de nuestra tienda!  
-
+Hasta aquí, algunas muestras de la funcionalidad básica, pero ya sabes, puedes investigar tocando todos los botones que se te ocurran y ver a donde te llevan. ¡Esperamos que disfrutes mucha nuestra tienda! ¡Entra cuando quieras!
+Hasta entonces...
 Travesura realizada.
-
 
 # Mejoras
 ## Front
