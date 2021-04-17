@@ -57,9 +57,19 @@ Hasta entonces...
 Travesura realizada.
 
 # Mejoras
+Se han implementado ciertas mejoras en la realización de esta práctica, algunas visibles y otras no tanto.
 ## Front
-## Back
+En la parte del front se han diseñado más productos de los que se pedían, tres subtiendas con 9 artículos en total.  
+La mejora más significativa y laboriosa en el front-end, ha sido el fondo, que está realizado con css y javascript, y se encuentra en movimiento. Hay un archivo, el app.js, desde el que se pueden cambiar las propiedades del fondo. Como por ejemplo hacer que haya más partículas, que seán más grandes, o que una serie de líneas las una entre sí.
 
+## Back
+En la parte del back, dos mejoras principalmente.
+La primera es que, se solicite el recurso que se solicite, sí es erróneo, nos devuelve la página de error. Se incluye esto como mejora porque aunque yo había entendido que era una especificación de la parte básica, no había tenido éxito hasta trastear por diversas páginas web y leer códigos ajenos. A continuación gif demostrativo. Así pues también se puede visualizar en la consola que es un mensaje de error 404.  
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/recurso_invalido.gif)  
+
+La segunda es la que se sugería en el enunciado, crear una página html al vuelo al escribir el recurso ls. De nuevo un gif clarificatorio donde se muestra su funcionamiento y tanto la salida por consola, como en la página web. Obviamente cuando se detiene el servidor, la página web no se encuentra.  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
