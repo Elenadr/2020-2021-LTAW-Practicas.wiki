@@ -6,6 +6,8 @@
     * [Back-end](#back-end)
 * [Manual de usuario](#manual-de-usuario)  
 * [Mejoras](#mejoras)
+   * [Front](#front)
+   * [Back](#back)
 * [Autor](#autor)
 * [Licencia](#licencia)
 # Documentación técnica
