@@ -11,7 +11,8 @@
 * [Licencia](#licencia)
 # Documentación técnica
 ## Front-end
-En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se han creado varias páginas html, con sus correspondientes documentos de estilo en css. Importante observar el fondo de la web, que está en movimiento, se ha realizado con ayuda de Javascript.
+En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se han creado varias páginas html, con sus correspondientes documentos de estilo en css. Importante observar el fondo de la web, que está en movimiento, se ha realizado con ayuda de Javascript.  
+Todas las imágenes necesarias para la visualización se encuentran en la carpeta [wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/wiki) de la P1, subidas a github, no es necesario descargarlas.
 
 ## Back-end
 En lo que se refiere al back, para programar el servidor web se ha utilizado nodejs. 
@@ -72,6 +73,8 @@ server.listen(PUERTO);
 
 console.log("Server On. Listening in port: " + PUERTO);
 ```
+_Notesé que falta por explicar una parte del código, que es relativa a las mejoras, y se explicará en adelante._
+
 # Manual de usuario
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
@@ -81,12 +84,9 @@ Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a s
 
      * Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habitual, te dejo el camino tedioso pero igualmente funcional.
 Dentro de mi repositorio en la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Tienda, las demás puedes borrarlas.
-2. Una vez que tengas la carpeta descargada, hay que descomprimirla.
-3. Estamos casi, ahora, abre un terminal, y metete en la carpeta tienda y una vez dentro ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
+2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta tienda una vez allí ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
-
-En tu caso puede que sea algo distinto si tienes la carpeta tienda en otra ruta.
 
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
