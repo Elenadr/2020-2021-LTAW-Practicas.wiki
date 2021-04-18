@@ -29,8 +29,26 @@ if (camino=='pages/')
       camino='pages/main.html';
 ```
 Mediante el módulo fs, procedemos a comprobar la existencia o no del archivo solicitado.  
+```node
+    fs.stat(camino, error => {
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/c%C3%B3digo.png)  
+      if (!error) {
+
+        fs.readFile(camino, (error,contenido) => {
+          if (error) {
+            res.writeHead(500, {'Content-Type': 'text/plain'});
+            res.write('Error interno');
+            res.end();					
+          } else {           
+            const vec = camino.split('.');
+            const extension=vec[vec.length-1];
+            const mimearchivo=mime[extension];
+            res.writeHead(200, {'Content-Type': 'mimearchivo'});
+            res.write(contenido);
+            res.end();
+          }
+        });
+```
 
 Se ejecuta read File para leer el contenido. El primer parámetro verifica el nombre del html(camino) y el segundo es una función que tiene los parametros error y contenido del archivo.
 Si ha habido un error interno, se retorna código 500. Si no, hay que separar por el punto la constante camino, por eso se hace el split. Así, si hemos solicitado ollivander.html, nos separa en un lado ollivander y en otro html.
