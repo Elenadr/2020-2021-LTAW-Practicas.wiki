@@ -54,9 +54,16 @@ Se ejecuta read File para leer el contenido. El primer parámetro verifica el no
 Si ha habido un error interno, se retorna código 500. Si no, hay que separar por el punto la constante camino, por eso se hace el split. Así, si hemos solicitado ollivander.html, nos separa en un lado ollivander y en otro html.
 Se comprueba la extension, y se utiliza ahora mime. Se escribe en la cabecera el tipo de mime, según el que se haya leído, puede ser css, html, ico o simplemente un jpg, no hemos definido más porque para nuestra web no es necesario.  
 
-Si no existe el archivo, entramos en el else, que realmente es el primero que se ejecuta.  
-
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/codigoelse.png)  
+Si no existe el archivo, entramos en el else, que realmente es el primero que se ejecuta.
+```node
+    }else{
+            console.log("Recurso inexistente");
+            fs.readFile('pages/fail.html',(error,contenido) => {
+            res.writeHead(404, {'Content-Type': 'text/html'});
+            res.write(contenido);    
+            return res.end();
+          });
+```
 Muestra el código de error 404, siempre devuelve un html, que va a ser nuestro fail.html.  
 Por último, dos líneas, la primera para que el servidor escuche, y la segunda una traza de cpntrol en la consola para ver si el server está escuchando.
 ```node
