@@ -14,6 +14,39 @@
 En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se han creado varias páginas html, con sus correspondientes documentos de estilo en css. Importante observar el fondo de la web, que está en movimiento, se ha realizado con ayuda de Javascript.
 
 ## Back-end
+En lo que se refiere al back, para programar el servidor web se ha utilizado nodejs. 
+Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: http, fs y url. 
+Después se define en una constante el puerto, siendo 9000, pero pudiendose cambiar sin tener que tocar más código segun las necesidades del usuario.  
+Y posteriormente se define una constante llamada mime, para la carga correcta de las hojas de estilo, las imágenes y los iconos, es necesario definir una constante llamada mime. Los MIME Types son la manera estándar de mandar contenido a través de internet. Especifican a cada archivo con su tipo de contenido.  
+Una vez tenemos todo definido, se crea el server.
+```node
+const server = http.createServer((req, res)
+```
+Dentro del server, tenemos `const objecturl = url.parse(req.url);` con ello pretendemos obtener las distintas partes de la url y así poder separar el recurso y el nombre del archivo html. Además se inicializa una variable con el nombre de la carpeta que tiene los html  `let camino='pages'+objecturl.pathname;` En nuestro caso los archivos, html y css se encuentran en la carpeta pages.  
+Si en la url no viene ninguna página, redirigimos a main.html, nuestro sitio principal de la tienda. Es decir si se solicita desde el navegador http://127.0.0.1:9000/ , se muestra main.html.
+```node
+if (camino=='pages/')
+      camino='pages/main.html';
+```
+Mediante el módulo fs, procedemos a comprobar la existencia o no del archivo solicitado.  
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/c%C3%B3digo.png)  
+
+Se ejecuta read File para leer el contenido. El primer parámetro verifica el nombre del html(camino) y el segundo es una función que tiene los parametros error y contenido del archivo.
+Si ha habido un error interno, se retorna código 500. Si no, hay que separar por el punto la constante camino, por eso se hace el split. Así, si hemos solicitado ollivander.html, nos separa en un lado ollivander y en otro html.
+Se comprueba la extension, y se utiliza ahora mime. Se escribe en la cabecera el tipo de mime, según el que se haya leído, puede ser css, html, ico o simplemente un jpg, no hemos definido más porque para nuestra web no es necesario.  
+
+Si no existe el archivo, entramos en el else, que realmente es el primero que se ejecuta.  
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/codigoelse.png)  
+Muestra el código de error 404, siempre devuelve un html, que va a ser nuestro fail.html.  
+Por último, dos líneas, la primera para que el servidor escuche, y la segunda una traza de cpntrol en la consola para ver si el server está escuchando.
+```node
+
+server.listen(PUERTO);
+
+console.log("Server On. Listening in port: " + PUERTO);
+```
 # Manual de usuario
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
@@ -64,13 +97,15 @@ La mejora más significativa y laboriosa en el front-end, ha sido el fondo, que 
 
 ## Back
 En la parte del back, dos mejoras principalmente.
-La primera es que, se solicite el recurso que se solicite, sí es erróneo, nos devuelve la página de error. Se incluye esto como mejora porque aunque yo había entendido que era una especificación de la parte básica, no había tenido éxito hasta trastear por diversas páginas web y leer códigos ajenos. A continuación gif demostrativo. Así pues también se puede visualizar en la consola que es un mensaje de error 404.  
+La primera es que, se solicite el recurso que se solicite, sí es erróneo, nos devuelve la página de error.  A continuación gif demostrativo. Así pues también se puede visualizar en la consola que es un mensaje de error 404.  
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/recurso_invalido.gif)  
 
 La segunda es la que se sugería en el enunciado, crear una página html al vuelo al escribir el recurso ls. De nuevo un gif clarificatorio donde se muestra su funcionamiento y tanto la salida por consola, como en la página web. Obviamente cuando se detiene el servidor, la página web no se encuentra.    
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)  
+
+Hasta aquí la aventura 1, nos seguimos leyendo en próximos capítulos.  
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
