@@ -127,9 +127,11 @@ Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a s
 
      * Si esta opción no funcionara...
 Dentro de mi repositorio en la [P3](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Chat, las demás puedes borrarlas.
-2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta tienda una vez allí ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
+2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta tienda una vez allí ejecuta el server.  Una vez en el path, ejecutar:
+>npm install
+>node chat-server.js
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
+
 
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
