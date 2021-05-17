@@ -13,10 +13,12 @@
 # Documentación técnica
 ## Front-end
 En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se ha creado una página html, con su correspondiente documentos de estilo en css.  
+El html, y el css, son sencillos, no presentan ninguna dificultad especial.
 Todas las imágenes necesarias para la visualización se encuentran en la carpeta [wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3/wiki) de la P3, subidas a github, no es necesario descargarlas.
 
 ## Back-end
 En lo que se refiere al back, para programar el servidor web se ha utilizado nodejs. 
+Hay un cliente y un servidor. Vamos a explicar el archivo relativo al server, ***chat-server.js***
 Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: socket.io, http, express, colors(para el terminal) y snakeNames. 
 Después se define en una constante el puerto, siendo 9000, pero pudiendose cambiar sin tener que tocar más código según las necesidades del usuario.  
 
@@ -81,44 +83,68 @@ Ahora definimos para reenviar todos los mensajes a los clientes conectados. Y es
     }
   });
 ```
-Por último en el archivo chat-server.js, se lanza el server httl `server.listen(PUERTO);`
+Por último en el archivo ***chat-server.js***, se lanza el server httl `server.listen(PUERTO);`
 
-En cuanto al archivo cliente.js, aquí recuperamos los elementos del html:
+En cuanto al archivo ***cliente.js***, aquí recuperamos los elementos del html:
 ```node
 const display = document.getElementById("display");
 const msg_entry = document.getElementById("msg_entry");
 const send = document.getElementById("send");
 const audio = document.getElementById("audio");
 ```
+Se crea el websocket para establecer la conexión con el server `const socket = io();`
+Cada vez que se mande un mensaje de introduce un salto de línea:
+```node
+  socket.on("message", (msg_entry)=>{
+  display.innerHTML += "<br> > " + msg_entry;
+});
+```
+Se configura el envío de un mensaje por parte del cliente, cuando se pulse el botón send, o cuando se pulse intro.
+```node
+send.onclick = () => {
+  if (msg_entry.value)
+    socket.send(msg_entry.value);
 
-
+  //-- Borrar el mensaje actual
+  msg_entry.value = "";
+}
+//-- Al apretar el botón se envía un mensaje al servidor
+msg_entry.onchange = () => {
+  if (msg_entry.value)
+    socket.send(msg_entry.value);
+  
+  //-- Borrar el mensaje actual
+  msg_entry.value = "";
+}
+```
+Y en el archivo ***client.js*** eso sería suficiente. 
 # Manual de usuario
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
-1. Lo primero que tienes que hacer para disfrutar es descargar los archivos para ello tenemos dos opciones: 
+1. Lo primero que tienes que hacer para empezar a chatear es descargar la carpeta chat de mi repo: 
 
-     *  La primera es la más sencilla, te he preparado un enlace para que te sea más cómodo y no tengas que perderte demasiado en mi repositorio. No te preocupes, no te va a descargar nada raro, solo algo muy mágico. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1/Tienda)  
+     *  Como siempre te dejo el camino fácil. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3/Chat)  
 
-     * Si esta opción no funcionara... Que con la tecnología ya se sabe que es algo habitual, te dejo el camino tedioso pero igualmente funcional.
-Dentro de mi repositorio en la [P1](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P1) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Tienda, las demás puedes borrarlas.
+     * Si esta opción no funcionara...
+Dentro de mi repositorio en la [P3](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Chat, las demás puedes borrarlas.
 2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta tienda una vez allí ejecuta el server. En mi caso está en Descargas asi que tengo que ejecutar los siguientes comandos:
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/shell.png)  
 
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
-5. ¡Tachaaaan! Bienvenido al Callejón Diagon, con la pandemia y los confinamientos, nos hemos visto obligados a modernizarnos y nos hemos pasado a la venta online. En nuestra página principal puedes encontrar acceso a tres de nuestras tiendas, vamos poco a poco, y en cada una de ella variedad de artículos.   
+5. ¡Tachaaaan! Bienvenido al Chat Mágico.   
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)  
 
-6. Lo suyo es que te pierdas por la web y explores por tu cuenta (¡Para eso está!), cualquier botón puede llevarte a algún lado, recuerda que somos magos, pero te voy a enseñar un poco lo básico.  
+6. Lo suyo es que te pongas a chatear, a ver quién hay online, pero te voy a enseñar algunas funciones:  
 
- * Puedes acceder a las tiendas desde la pantalla principal, ver los articulos, y regresar siempre a Home, dando a la casita.  
+ * Aviso de conexiones y desconexiones.  
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ollivander.gif?raw=true)  
 
   
- * Desde cada artículo tienes un botón back, que te lleva a la subtienda y no a home.  
+ * .  
 
  ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/quidditc.gif?raw=true)  
 
@@ -127,27 +153,26 @@ Dentro de mi repositorio en la [P1](https://github.com/Elenadr/2020-2021-LTAW-Pr
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/honeyduke.gif)  
 
-Hasta aquí, algunas muestras de la funcionalidad básica, pero ya sabes, puedes investigar tocando todos los botones que se te ocurran y ver a donde te llevan. ¡Esperamos que disfrutes mucha nuestra tienda! ¡Entra cuando quieras!
+Hasta aquí, algunas muestras de la funcionalidad básica. ¡Esperamos que disfrutes mucho de nuestro chat! ¡Entra cuando quieras!
 Hasta entonces...
 Travesura realizada.
 
 # Mejoras
 Se han implementado ciertas mejoras en la realización de esta práctica, algunas visibles y otras no tanto.
 ## Front
-En la parte del front se han diseñado más productos de los que se pedían, tres subtiendas con 9 artículos en total.  
-La mejora más significativa y laboriosa en el front-end, ha sido el fondo, que está realizado con css y javascript, y se encuentra en movimiento. Hay un archivo, el app.js, desde el que se pueden cambiar las propiedades del fondo. Como por ejemplo hacer que haya más partículas, que seán más grandes, o que una serie de líneas las una entre sí.
+Se le ha dado un estilo personalizado con la temática que ya es habitual en mi github. Como decimos los potterheads, ALWAYS.
 
 ## Back
 En la parte del back, dos mejoras principalmente.
-La primera es que, se solicite el recurso que se solicite, sí es erróneo, nos devuelve la página de error.  A continuación gif demostrativo. Así pues también se puede visualizar en la consola que es un mensaje de error 404.  
+La primera es que, cuando se envía un mensaje se reproduce un sonido, asi que asegurate de tener los permisos de sonido activados en tu navegador. EVERYBODY SOUND ON!
+Se ha implementado en el client.js, importando el audio, y con la línea `audio.play()` cada vez que se pulse intro o se pinche send.
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/recurso_invalido.gif)  
-
-La segunda es la que se sugería en el enunciado, crear una página html al vuelo al escribir el recurso ls. De nuevo un gif clarificatorio donde se muestra su funcionamiento y tanto la salida por consola, como en la página web. Obviamente cuando se detiene el servidor, la página web no se encuentra.    
-
+La segunda mejora se ha implementado ayudandonos de un npm, concretamente el de snake names, que asigna nombres aleatorios a los usuarios identificandolos. Dos líneas fundalmente en el chat-server.js para que esto funcione:   
+`const snakeNames = require('snake-names');`
+`socket.id =  snakeNames.random() ;`
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)  
 
-Hasta aquí la aventura 1, nos seguimos leyendo en próximos capítulos.  
+Hasta aquí la aventura 3, nos leemos en el último capí.  
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
