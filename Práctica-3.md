@@ -140,20 +140,20 @@ Dentro de mi repositorio en la [P3](https://github.com/Elenadr/2020-2021-LTAW-Pr
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P3/wiki/chat.png)  
 
 6. Lo suyo es que te pongas a chatear, a ver quién hay online, pero te voy a enseñar algunas funciones:  
+ * Comandos.  
 
- * Aviso de conexiones y desconexiones.  
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/comandos.gif)    
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ollivander.gif?raw=true)  
+ * Aviso de conexiones.  
+
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/establecimiento.gif)  
 
   
- * .  
+ * Envío de mensajes 
 
- ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/quidditc.gif?raw=true)  
+ ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/fin.gif)  
 
 
- * Si intentas añadir al carrito o buscar un artículo te lleva a la página de error.  
-
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/honeyduke.gif)  
 
 Hasta aquí, algunas muestras de la funcionalidad básica. ¡Esperamos que disfrutes mucho de nuestro chat! ¡Entra cuando quieras!
 Hasta entonces...
