@@ -131,13 +131,13 @@ Dentro de mi repositorio en la [P3](https://github.com/Elenadr/2020-2021-LTAW-Pr
 >npm install
 >node chat-server.js
 
-
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/shell.png)
 
 4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
 > 127.0.0.1:9000/
 5. ¡Tachaaaan! Bienvenido al Chat Mágico.   
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P3/wiki/chat.png)  
 
 6. Lo suyo es que te pongas a chatear, a ver quién hay online, pero te voy a enseñar algunas funciones:  
 
