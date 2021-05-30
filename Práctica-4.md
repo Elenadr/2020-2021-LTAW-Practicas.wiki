@@ -110,21 +110,10 @@ electron.app.on('ready', () => {
         }
     });
 
-  //-- En la parte superior se nos ha creado el menu
-  //-- por defecto
-  //-- Si lo queremos quitar, hay que añadir esta línea
-  //win.setMenuBarVisibility(false)
-
-  //-- Cargar contenido web en la ventana
-  //-- La ventana es en realidad.... ¡un navegador!
-  //win.loadURL('https://www.urjc.es/etsit');
-
   //-- Cargar interfaz gráfica en HTML
   win.loadFile("chat_electron.html");
 
   //-- Esperar a que la página se cargue y se muestre
-  //-- y luego enviar el mensaje al proceso de renderizado para que 
-  //-- lo saque por la interfaz gráfica
   win.on('ready-to-show', () => {
     win.webContents.send('ip', 'http://' + ip.address() + ':' + PUERTO);
   });
