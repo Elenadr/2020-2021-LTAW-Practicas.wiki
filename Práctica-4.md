@@ -23,27 +23,6 @@ Después se define en una constante el puerto, siendo 9000, pero pudiendose camb
 ```node
 //-- Cargar el módulo de electron
 const electron = require('electron');
-//-- Cargar las dependencias
-const socket = require('socket.io');
-const http = require('http');
-const express = require('express');
-const colors = require('colors');
-const snakeNames = require('snake-names');
-const ip = require('ip');
-const PUERTO = 9000;
-
-
-//-- Crear una nueva aplciacion web
-const app = express();
-
-//-- Crear un servidor, asosiaco a la App de express
-const server = http.Server(app);
-
-//-- Crear el servidor de websockets, asociado al servidor http
-const io = socket(server);
-
-let counter = 0;
-
 
 //-- Variable para acceder a la ventana principal
 //-- Se pone aquí para que sea global al módulo principal
@@ -100,37 +79,10 @@ io.on('connect', (socket) => {
     //-- Enviar al render
     win.webContents.send('msg_client', socket.id + ': '  + msg);
     if (msg.startsWith("/")) {
-      console.log("Ojo, es un comando".orange);
-        if (msg == "/help") {
-            socket.send(
-              "Commands:" 
-            + "<br>"+ 
-            '<b> / help </b>' + "   " + 'Will show a list with all supported spells'
-            + "<br>"+ 
-            '<b> / list </b>' + "   " + 'Will return the number of connected magicians'
-            + "<br>"+ 
-            '<b> / hello </b>' + "   " + "The server will return the magic greeting"
-            + "<br>"+ 
-            '<b> / date </b>' + "   " + "It will return the date");
-        }else if (msg == "/list") {
-            socket.send("Magicians in the chat: " + "<b>"+ counter + "</b>");
-        }else if (msg == "/hello") {
-            socket.send("Welcome! Like Hagrid told Harry: "  + "<b> You are a wizard </b>");
-        }else if (msg == "/date") {
-            let now= new Date();
-            console.log("date".green + 'La fecha actual es',now);
-            socket.send("Today is:  <b>" + now + "</b>");
-            
-        }else{
-          console.log("Out muggle".purple);
-        }    
+     ...
+     ...
     }else{
-      console.log("Mensaje Recibido!: " + socket.id + msg.blue);
-
-      //-- Reenviarlo a todos los clientes conectados
-      
-      io.send("<b>" + socket.id + "</b> : "  + msg);
-      
+     ...  
     }
   });
 
@@ -178,7 +130,6 @@ electron.app.on('ready', () => {
   });
 });
 
-
 //-- Esperar a recibir los mensajes de botón apretado (Test) del proceso de 
 //-- renderizado. Al recibirlos se escribe una cadena en la consola
 electron.ipcMain.handle('test', (event, msg) => {
@@ -188,7 +139,12 @@ electron.ipcMain.handle('test', (event, msg) => {
 
 ```
 
-El código es muy similar al de la P3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
+El código es muy similar al de la P3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. 
+Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
+Configuramos para que s eabrá electron con el tamaño que queremos.
+En el html, configurada la estructura, y en el css el estilo de todo.
+En el html, se cargan el css, el index.js y el main.js.
+Cuando se mete un nuevo cliente, cuando se manda mensaje, cuando se desconecta, metemos la línea para que a electron le llegue.
 
 En cuanto al archivo ***index.js***, aquí recuperamos los elementos del html:
 ```node
