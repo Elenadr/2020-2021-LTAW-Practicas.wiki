@@ -274,30 +274,20 @@ Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesar
 
 >npm start
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/shell.png)
 
-4. Ahora viene lo divertido, y estávez se abre solo, con ustedes mi primera aplicación con electron
-5. ¡Tachaaaan! ¡Bienvenido!   
+3. Y Voilá! Tenemos nuestra aplicación en marcha.
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/arranque.gif)
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P3/wiki/chat.png)  
+4. 
+5.
+6. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads...
 
-6. Lo suyo es que te pongas a chatear, a ver quién hay online, pero te voy a enseñar algunas funciones:  
- * Comandos.  
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/comandos.gif)    
-
- * Aviso de conexiones.  
-
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/establecimiento.gif)  
-
-  
- * Envío de mensajes 
-
- ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/fin.gif)  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/chat.png) 
 
 
 
-Hasta aquí, algunas muestras de la funcionalidad básica. ¡Esperamos que disfrutes mucho de nuestro chat! ¡Entra cuando quieras!
+Hasta aquí puedo leer ¡Espero que te guste la app! ¡Vulve cuando quieras, encantados de chatear!
 Hasta entonces...
 Travesura realizada.
 
@@ -309,7 +299,12 @@ After all this exams?
 ALWAYS.
 
 ## Back
-En la parte del back, en cuando a información se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. 
+En la parte del back, en cuando a información se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. Aquí un gif de como he accedido al chat usando el qr, además de un pantallazo de la app de electron donde se ve el mismo user, y se recibe el hola.  
+ 
+
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movil.gif)  
+
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movilpc.png)
 
 Hasta aquí la aventura de LTAW, una pena no haber tenido más tiempo ya que la he disfrutado muchísimo, también la he sufrido. Pronto más y mejor, el back y el front para Hermione no acaba aquí.
 
