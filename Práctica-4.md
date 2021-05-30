@@ -192,37 +192,73 @@ El código es muy similar al de la p3, ya que estamos reciclando el chat, que va
 
 En cuanto al archivo ***index.js***, aquí recuperamos los elementos del html:
 ```node
+const btn_test = document.getElementById("btn_test");
 const display = document.getElementById("display");
-const msg_entry = document.getElementById("msg_entry");
-const send = document.getElementById("send");
-const audio = document.getElementById("audio");
+const info1 = document.getElementById("info1");
+const info2 = document.getElementById("info2");
+const info3 = document.getElementById("info3");
+const info4 = document.getElementById("info4");
+const info5 = document.getElementById("info5");
+const info6 = document.getElementById("info6");
+const print = document.getElementById("print");
+const usuarios = document.getElementById("users");
+const ip_dir = document.getElementById("ip_dir");
+const qr = document.getElementById("qr");
 ```
-Se crea el websocket para establecer la conexión con el server `const socket = io();`
-Cada vez que se mande un mensaje de introduce un salto de línea:
+Se accede a la API de node para extraer la informaciín de arquitectura del sistem, plataforma, versiones...
 ```node
-  socket.on("message", (msg_entry)=>{
-  display.innerHTML += "<br> > " + msg_entry;
+info1.textContent = process.arch;
+info2.textContent = process.platform;
+info3.textContent = process.cwd();
+
+info4.textContent = process.versions.node;
+info5.textContent = process.versions.chrome;
+info6.textContent = process.versions.electron;
 });
 ```
-Se configura el envío de un mensaje por parte del cliente, cuando se pulse el botón send, o cuando se pulse intro.
+Mandamos a electron los datos que queremos que imprima. Mandamos el númeor de usuarios conectados al chat.
 ```node
-send.onclick = () => {
-  if (msg_entry.value)
-    socket.send(msg_entry.value);
-
-  //-- Borrar el mensaje actual
-  msg_entry.value = "";
-}
-//-- Al apretar el botón se envía un mensaje al servidor
-msg_entry.onchange = () => {
-  if (msg_entry.value)
-    socket.send(msg_entry.value);
-  
-  //-- Borrar el mensaje actual
-  msg_entry.value = "";
+electron.ipcRenderer.on('users', (event, message) => {
+    console.log("Recibido: " + message);
+    usuarios.textContent = message;
+});
+```
+Si se pulsa el botón, aparentemente en electron no ocurre nada, pero manda un mensaje a los clientes conectados.
+```node
+btn_test.onclick = () => {
+    console.log("Botón apretado!");
+    electron.ipcRenderer.invoke('test', "Testing app: Patronus inbox");
 }
 ```
-Y en el archivo ***client.js*** eso sería suficiente. 
+Imprimimos los mensajes de los clientes en electron en el display.
+```node
+electron.ipcRenderer.on('msg_client', (event, message) => {
+    display.innerHTML += message + "<br>";
+    display.scrollTop = message.scrollHeight;
+});
+```
+Imprimimos los mensajes recibidos del main.
+```node
+electron.ipcRenderer.on('print', (event, message) => {
+    console.log("Recibido: " + message);
+    print.textContent = message;
+    
+  });
+```
+Por último imprimimos la url donde está el chat, y un código qr para acceder al chat desde el móvil.
+```node
+  electron.ipcRenderer.on('ip', (event, message) => {
+    console.log("Recibido: " + message);
+    ip_dir.textContent = message;
+        
+        qrcode.toDataURL(message, function (err, url) {
+            console.log("Imprimiendo codigo qr");
+            qr.src = url;
+        });
+
+});
+```
+Y en el archivo ***index.js*** eso sería suficiente. 
 # Manual de usuario
 Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
 
