@@ -12,42 +12,93 @@
 * [Licencia](#licencia)
 # Documentación técnica
 ## Front-end
-En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI, se ha creado una página html, con su correspondiente documentos de estilo en css.  
+En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI.
 El html, y el css, son sencillos, no presentan ninguna dificultad especial.
-Todas las imágenes necesarias para la visualización se encuentran en la carpeta [wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3/wiki) de la P3, subidas a github, no es necesario descargarlas.
 
 ## Back-end
-En lo que se refiere al back, para programar el servidor web se ha utilizado nodejs. 
+Tenemos dos archivos js, index.js y main.js. Vamos a explicar el **main.js**. 
 Hay un cliente y un servidor. Vamos a explicar el archivo relativo al server, ***chat-server.js***
 Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: socket.io, http, express, colors(para el terminal) y snakeNames. 
 Después se define en una constante el puerto, siendo 9000, pero pudiendose cambiar sin tener que tocar más código según las necesidades del usuario.  
+```node
+//-- Cargar el módulo de electron
+const electron = require('electron');
+//-- Cargar las dependencias
+const socket = require('socket.io');
+const http = require('http');
+const express = require('express');
+const colors = require('colors');
+const snakeNames = require('snake-names');
+const ip = require('ip');
+const PUERTO = 9000;
 
-Una vez tenemos todo reuerido, se crea la app web, el server y el servidor de websockets.
-```node
+
+//-- Crear una nueva aplciacion web
 const app = express();
+
+//-- Crear un servidor, asosiaco a la App de express
 const server = http.Server(app);
+
+//-- Crear el servidor de websockets, asociado al servidor http
 const io = socket(server);
-```
-Se inicializa una variable contador, para almacenar el número de usuarios conectados al chat.
-Definimos desde donde queremos que parta el chat, es decir que abra chat.html.
-Ahora vamos on la gestión de sockets io, se inica la conexión, aumentando el contador por cada conexión, y dandole la bienvenida al usuario al que se le asigna un nombre aleatorio con el módulo snakeNames.  Avisa al resto de usuarios si los hubiera quien ha entrado en la sala.
-```node
+
+let counter = 0;
+
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', (req, res) => {
+  let path = __dirname + '/public/chat.html';
+  res.sendFile(path);
+  console.log("Acceso a " + path);
+});
+
+//-- Esto es necesario para que el servidor le envíe al cliente la
+//-- biblioteca socket.io para el cliente
+app.use('/', express.static(__dirname +'/'));
+app.use(express.static('public'));
+
+//------------------- GESTION SOCKETS IO
+//-- Evento: Nueva conexion recibida
+io.on('connect', (socket) => {
+  
+  console.log('** NUEVA CONEXIÓN **'.yellow + socket.id);
+
+   //-- Le damos la bienvenida a través del evento 'hello'
    counter += 1;
+    //-- Enviar numero de usuarios al renderer
+  win.webContents.send('users', counter);
    socket.id =  snakeNames.random() ;
    socket.send('<b> APARECIUM! </b>' + "  "+  'Welcome to magic chat' + "  " + socket.id + "!" );
-   socket.broadcast.emit('message', '<b> ALOHOMORA! </b>' + "  "+ "<i>" + socket.id  + "</i> " +'joins the chat. ');
-```
-Se define tambien el evento de desconexión que avisa que usuario ha abanadonado la sesión.
-```node
-    socket.on('disconnect', function(){
+   win.webContents.send('msg_client', '<b> APARECIUM! </b>' + "  "+  'Welcome to magic chat' + "  " + socket.id + "!" );
+  
+     //-- Enviar mensaje de nuevo usuario a todos los usuarios
+  io.send( '<b> ALOHOMORA! </b>' + "  "+ "<i>" + socket.id  + "</i> " +'joins the chat. ');
+
+  //-- Enviar al render mensaje de conexion
+  win.webContents.send('msg_client', '<b> ALOHOMORA! </b>' + "  "+ "<i>" + socket.id  + "</i> " +'joins the chat. ');
+
+  //-- Evento de desconexión
+  socket.on('disconnect', function(){
     console.log('** CONEXIÓN TERMINADA **'.yellow);
     counter -= 1;
-    socket.broadcast.emit('message', '<b> EVANESCO! </b>' + "  "+ "<i>" +  socket.id  + " </i> " + 'left the chat. ');
+    win.webContents.send('users', counter);
+
+        //-- Enviar mensaje de desconexión de usuario a todos los usuarios
+        io.send( '<b> EVANESCO! </b>' + "  "+ "<i>" +  socket.id  + " </i> " + 'left the chat. ');
+
+        //-- Enviar al render mensaje de desconexion
+        win.webContents.send('msg_client', '<b> EVANESCO! </b>' + "  "+ "<i>" +  socket.id  + " </i> " + 'left the chat. ');
   });  
-```
-Ahora definimos para reenviar todos los mensajes a los clientes conectados. Y especificamos que cuando el mensaje empieza por /, hay que entrr en este if, donde se define cada uno de los eventos. /help, /list, /hello y /date. Y en caso de que el mensaje no empiece por eso, se envía con normalidad.
-```node
+
+
+  //-- Mensaje recibido: Reenviarlo a todos los clientes conectados
   socket.on("message", (msg)=> {
+    //-- Enviar al render
+    win.webContents.send('msg_client', socket.id + ': '  + msg);
     if (msg.startsWith("/")) {
       console.log("Ojo, es un comando".orange);
         if (msg == "/help") {
@@ -82,10 +133,64 @@ Ahora definimos para reenviar todos los mensajes a los clientes conectados. Y es
       
     }
   });
-```
-Por último en el archivo ***chat-server.js***, se lanza el server httl `server.listen(PUERTO);`
 
-En cuanto al archivo ***cliente.js***, aquí recuperamos los elementos del html:
+});
+//-- Lanzar el servidor HTTP
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+
+console.log("Arrancando electron...");
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 1000,   //-- Anchura 
+        height: 850,  //-- Altura
+
+        //-- Permitir que la ventana tenga ACCESO AL SISTEMA
+        webPreferences: {
+          nodeIntegration: true,
+          contextIsolation: false
+        }
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar contenido web en la ventana
+  //-- La ventana es en realidad.... ¡un navegador!
+  //win.loadURL('https://www.urjc.es/etsit');
+
+  //-- Cargar interfaz gráfica en HTML
+  win.loadFile("chat_electron.html");
+
+  //-- Esperar a que la página se cargue y se muestre
+  //-- y luego enviar el mensaje al proceso de renderizado para que 
+  //-- lo saque por la interfaz gráfica
+  win.on('ready-to-show', () => {
+    win.webContents.send('ip', 'http://' + ip.address() + ':' + PUERTO);
+  });
+});
+
+
+//-- Esperar a recibir los mensajes de botón apretado (Test) del proceso de 
+//-- renderizado. Al recibirlos se escribe una cadena en la consola
+electron.ipcMain.handle('test', (event, msg) => {
+  io.send(msg);
+  win.webContents.send('msg', msg);
+});
+
+```
+
+El código es muy similar al de la p3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
+
+En cuanto al archivo ***index.js***, aquí recuperamos los elementos del html:
 ```node
 const display = document.getElementById("display");
 const msg_entry = document.getElementById("msg_entry");
