@@ -304,19 +304,14 @@ Travesura realizada.
 # Mejoras
 Se han implementado ciertas mejoras en la realización de esta práctica, algunas visibles y otras no tanto.
 ## Front
-Se le ha dado un estilo personalizado con la temática que ya es habitual en mi github. Como decimos los potterheads, ALWAYS.
+Se le ha dado un estilo personalizado con la temática que ya es habitual en mi github. 
+After all this exams? 
+ALWAYS.
 
 ## Back
-En la parte del back, dos mejoras principalmente.
-La primera es que, cuando se envía un mensaje se reproduce un sonido, asi que asegurate de tener los permisos de sonido activados en tu navegador. EVERYBODY SOUND ON!
-Se ha implementado en el client.js, importando el audio, y con la línea `audio.play()` cada vez que se pulse intro o se pinche send.
+En la parte del back, en cuando a información se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. 
 
-La segunda mejora se ha implementado ayudandonos de un npm, concretamente el de snake names, que asigna nombres aleatorios a los usuarios identificandolos. Dos líneas fundalmente en el chat-server.js para que esto funcione:   
-`const snakeNames = require('snake-names');`
-`socket.id =  snakeNames.random() ;`
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)  
-
-Hasta aquí la aventura 3, nos leemos en el último capí.  
+Hasta aquí la aventura de LTAW, una pena no haber tenido más tiempo ya que la he disfrutado muchísimo, también la he sufrido. Pronto más y mejor, el back y el front para Hermione no acaba aquí.
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
