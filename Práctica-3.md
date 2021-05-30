@@ -173,8 +173,7 @@ Se ha implementado en el client.js, importando el audio, y con la línea `audio.
 La segunda mejora se ha implementado ayudandonos de un npm, concretamente el de snake names, que asigna nombres aleatorios a los usuarios identificandolos. Dos líneas fundalmente en el chat-server.js para que esto funcione:   
 `const snakeNames = require('snake-names');`
 `socket.id =  snakeNames.random() ;`
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/ls.gif)  
-
+ 
 Hasta aquí la aventura 3, nos leemos en el último capí.  
 
 # Autor
