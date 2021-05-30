@@ -264,20 +264,20 @@ Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a s
 
 1. Lo primero que tienes que hacer para empezar a chatear es descargar la carpeta chat de mi repo: 
 
-     *  Como siempre te dejo el camino fácil. [Pincha aquí.](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3/Chat)  
+     *  Como siempre te dejo el [enlace](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P4/Homechat)  a la carpeta que contiene los archivos necesarios para que funcione todo correcto.
 
      * Si esta opción no funcionara...
-Dentro de mi repositorio en la [P3](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P3) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Chat, las demás puedes borrarlas.
-2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta tienda una vez allí ejecuta el server.  Una vez en el path, ejecutar:
+Dentro de mi repositorio en la [P4](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P4) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Homechat, las demás puedes borrarlas.
+2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta Homechat.  
+Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesarios para el correcto funcionamiento de esta práctica, y después la ejecución para que se lance electron.
 >npm install  
 
->node chat-server.js
+>npm start
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/shell.png)
 
-4. Ahora viene lo divertido, abre un navegador, preferiblemente Mozilla Firefox, y escribe lo siguiente:  
-> 127.0.0.1:9000/
-5. ¡Tachaaaan! Bienvenido al Chat Mágico.   
+4. Ahora viene lo divertido, y estávez se abre solo, con ustedes mi primera aplicación con electron
+5. ¡Tachaaaan! ¡Bienvenido!   
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P3/wiki/chat.png)  
 
