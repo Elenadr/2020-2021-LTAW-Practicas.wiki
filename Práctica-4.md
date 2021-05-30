@@ -188,7 +188,7 @@ electron.ipcMain.handle('test', (event, msg) => {
 
 ```
 
-El código es muy similar al de la p3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
+El código es muy similar al de la P3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
 
 En cuanto al archivo ***index.js***, aquí recuperamos los elementos del html:
 ```node
@@ -240,8 +240,7 @@ Imprimimos los mensajes recibidos del main.
 ```node
 electron.ipcRenderer.on('print', (event, message) => {
     console.log("Recibido: " + message);
-    print.textContent = message;
-    
+    print.textContent = message;   
   });
 ```
 Por último imprimimos la url donde está el chat, y un código qr para acceder al chat desde el móvil.
@@ -259,7 +258,7 @@ Por último imprimimos la url donde está el chat, y un código qr para acceder 
 ```
 Y en el archivo ***index.js*** eso sería suficiente. 
 # Manual de usuario
-Sabemos que estas deseando ver nuestras ofertas, pero primero hay unos pasos a seguir:
+Sabemos que estas deseando chatear con otros potterheads, pero primero hay unos pasos a seguir:
 
 1. Lo primero que tienes que hacer para empezar a chatear es descargar la carpeta chat de mi repo: 
 
@@ -283,14 +282,14 @@ Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesar
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/funcionamin.gif)  
 
 
-6. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads...
+5. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads...
 
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/chat.png) 
 
 
 
-Hasta aquí puedo leer ¡Espero que te guste la app! ¡Vulve cuando quieras, encantados de chatear!
+Hasta aquí puedo leer ¡Espero que te guste la app! ¡Vuelve cuando quieras, encantados de chatear!
 Hasta entonces...
 Travesura realizada.
 
