@@ -210,7 +210,6 @@ Se accede a la API de node para extraer la informaciín de arquitectura del sist
 info1.textContent = process.arch;
 info2.textContent = process.platform;
 info3.textContent = process.cwd();
-
 info4.textContent = process.versions.node;
 info5.textContent = process.versions.chrome;
 info6.textContent = process.versions.electron;
@@ -275,11 +274,15 @@ Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesar
 >npm start
 
 
-3. Y Voilá! Tenemos nuestra aplicación en marcha.
+3. Y Voilá! Tenemos nuestra aplicación en marcha.  
+
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/arranque.gif)
 
-4. 
-5.
+4. Y por acá un gif del funcionamiento general.  
+
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/funcionamin.gif)  
+
+
 6. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads...
 
 
@@ -299,14 +302,14 @@ After all this exams?
 ALWAYS.
 
 ## Back
-En la parte del back, en cuando a información se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. Aquí un gif de como he accedido al chat usando el qr, además de un pantallazo de la app de electron donde se ve el mismo user, y se recibe el hola.  
+En la parte del back, en cuando a información se da más información de la requerida, además se proporciona un código qr con el módulo de npm qrcode, para poder escanearlo y acceder al chat web. Aquí un gif de como he accedido al chat usando el qr con mi móvil, además de un pantallazo de la app de electron donde se ve el mismo user, y se recibe el hola.  
  
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movil.gif)  
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movilpc.png)
 
-Hasta aquí la aventura de LTAW, una pena no haber tenido más tiempo ya que la he disfrutado muchísimo, también la he sufrido. Pronto más y mejor, el back y el front para Hermione no acaba aquí.
+Hasta aquí la aventura de LTAW, una pena no haber tenido más tiempo ya que la he disfrutado muchísimo, aunque también la he sufrido. Pronto más y mejor, el back y el front para Hermione no acaban aquí.
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
