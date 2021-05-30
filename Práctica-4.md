@@ -308,6 +308,20 @@ En la parte del back, en cuando a información se da más información de la req
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movilpc.png)
 
+Otra mejora ha sido empaquetar la app para mi SO, es decir para MAC, he dejado preparado el package-son para que con un par de comandos puedas empaquetarlo en tu sistema ya que con lo que pesa no es viable subir a github la app empaquetada.
+Si ejecutas estos dos comandos desde el path homechat en tu terminal ya estaría listo!
+```node
+npm i electron-builder --save-dev 
+npm run dist
+```
+Se creara en el directorio una carpeta dist  
+
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/dist.png)  
+
+Dentro de la carpeta dist, mi programa empaquetado.  
+
+![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/dmg.png)
+
 Hasta aquí la aventura de LTAW, una pena no haber tenido más tiempo ya que la he disfrutado muchísimo, aunque también la he sufrido. Pronto más y mejor, el back y el front para Hermione no acaban aquí.
 
 # Autor
