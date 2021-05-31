@@ -14,32 +14,18 @@
 ## Front-end
 En cuanto al front, se ha llevado a cabo con las herramientas aprendidas en CSAI.
 El html, y el css, son sencillos, no presentan ninguna dificultad especial.
-
+En el html, configurada la estructura, y en el css el estilo de todo.
+En el html, se cargan el css, el index.js y el main.js.
 ## Back-end
 Tenemos dos archivos js, index.js y main.js. Vamos a explicar el **main.js**. 
-Hay un cliente y un servidor. Vamos a explicar el archivo relativo al server, ***chat-server.js***
-Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: socket.io, http, express, colors(para el terminal) y snakeNames. 
+
+Lo primero que se hace en el código es requerir los módulos que vamos a utilizar: socket.io, http, express, colors(para el terminal) y snakeNames, hasta aquí nada nuevo, requerimos el módulo electron. ```const electron = require('electron');```
 Después se define en una constante el puerto, siendo 9000, pero pudiendose cambiar sin tener que tocar más código según las necesidades del usuario.  
+
+El código es muy similar al de la P3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. 
+Otras novedades respecto al código de la P3 son el uso de ```let win = null;``` para acceder a la ventana principal.
+Cad vez que queremos mandar información a la ventana principal usaremos una línea similar a la siguiente ```win.webContents.send('users', counter);```Sencillamente habrá que cambiar lo que queremos mandar, en este caso, buscamos mandar el número de usuarios por eso usamos la variable counter. También mandaremos el mensaje de conexión de un nuevo cliente, los mensajes que escriba cada cliente y los avisos de desconexión. Cuando un cliente ejecuta en el chat web los comandos, no lo envíamos a la ventana principal, es una información que solo se le brinda al cliente que la requiere.
 ```node
-//-- Cargar el módulo de electron
-const electron = require('electron');
-
-//-- Variable para acceder a la ventana principal
-//-- Se pone aquí para que sea global al módulo principal
-let win = null;
-//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
-//-- Definir el punto de entrada principal de mi aplicación web
-app.get('/', (req, res) => {
-  let path = __dirname + '/public/chat.html';
-  res.sendFile(path);
-  console.log("Acceso a " + path);
-});
-
-//-- Esto es necesario para que el servidor le envíe al cliente la
-//-- biblioteca socket.io para el cliente
-app.use('/', express.static(__dirname +'/'));
-app.use(express.static('public'));
-
 //------------------- GESTION SOCKETS IO
 //-- Evento: Nueva conexion recibida
 io.on('connect', (socket) => {
@@ -49,7 +35,7 @@ io.on('connect', (socket) => {
    //-- Le damos la bienvenida a través del evento 'hello'
    counter += 1;
     //-- Enviar numero de usuarios al renderer
-  win.webContents.send('users', counter);
+   win.webContents.send('users', counter);
    socket.id =  snakeNames.random() ;
    socket.send('<b> APARECIUM! </b>' + "  "+  'Welcome to magic chat' + "  " + socket.id + "!" );
    win.webContents.send('msg_client', '<b> APARECIUM! </b>' + "  "+  'Welcome to magic chat' + "  " + socket.id + "!" );
@@ -91,7 +77,11 @@ io.on('connect', (socket) => {
 //-- ¡Que empiecen los juegos de los WebSockets!
 server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
+```
 
+
+Se configuran el largo y el ancho de la ventana principal de la aplicación. Se le dan permisos a la aplicación.
+``` node
 console.log("Arrancando electron...");
 //-- Punto de entrada. En cuanto electron está listo,
 //-- ejecuta esta función
@@ -109,7 +99,10 @@ electron.app.on('ready', () => {
           contextIsolation: false
         }
     });
-
+```
+Se configura el archivo html que tiene que abrirse cuando inicie la aplicación de electron. 
+Se espera a que cargue la aplicación (a veces puede tardar unos segundos). 
+```node
   //-- Cargar interfaz gráfica en HTML
   win.loadFile("chat_electron.html");
 
@@ -119,23 +112,13 @@ electron.app.on('ready', () => {
   });
 });
 
-//-- Esperar a recibir los mensajes de botón apretado (Test) del proceso de 
-//-- renderizado. Al recibirlos se escribe una cadena en la consola
 electron.ipcMain.handle('test', (event, msg) => {
   io.send(msg);
   win.webContents.send('msg', msg);
 });
-
 ```
 
-El código es muy similar al de la P3, ya que estamos reciclando el chat, que va a funcionar desde el navegador como en la P3. 
-Importante que requerimos el módulo electron con el que vamos a crear la aplicación. 
-Configuramos para que s eabrá electron con el tamaño que queremos.
-En el html, configurada la estructura, y en el css el estilo de todo.
-En el html, se cargan el css, el index.js y el main.js.
-Cuando se mete un nuevo cliente, cuando se manda mensaje, cuando se desconecta, metemos la línea para que a electron le llegue.
-
-En cuanto al archivo ***index.js***, aquí recuperamos los elementos del html:
+En cuanto al archivo ***index.js***, primero se recuperan los elementos del html:
 ```node
 const btn_test = document.getElementById("btn_test");
 const display = document.getElementById("display");
@@ -150,7 +133,7 @@ const usuarios = document.getElementById("users");
 const ip_dir = document.getElementById("ip_dir");
 const qr = document.getElementById("qr");
 ```
-Se accede a la API de node para extraer la informaciín de arquitectura del sistem, plataforma, versiones...
+Se accede a la API de node para extraer la informaciín de arquitectura del sistema, plataforma, versiones...
 ```node
 info1.textContent = process.arch;
 info2.textContent = process.platform;
@@ -160,21 +143,21 @@ info5.textContent = process.versions.chrome;
 info6.textContent = process.versions.electron;
 });
 ```
-Mandamos a electron los datos que queremos que imprima. Mandamos el númeor de usuarios conectados al chat.
+Mandamos a electron los datos que queremos que imprima. En este caso el número de clientes conectados al chat.
 ```node
 electron.ipcRenderer.on('users', (event, message) => {
     console.log("Recibido: " + message);
     usuarios.textContent = message;
 });
 ```
-Si se pulsa el botón, aparentemente en electron no ocurre nada, pero manda un mensaje a los clientes conectados.
+Si se pulsa el botón, aparentemente en electron no ocurre nada, pero se manda un mensaje a los clientes conectados, que verán en el chat web.
 ```node
 btn_test.onclick = () => {
     console.log("Botón apretado!");
     electron.ipcRenderer.invoke('test', "Testing app: Patronus inbox");
 }
 ```
-Imprimimos los mensajes de los clientes en electron en el display.
+Imprimimos los mensajes de los clientes en el display de la aplicación.
 ```node
 electron.ipcRenderer.on('msg_client', (event, message) => {
     display.innerHTML += message + "<br>";
@@ -188,7 +171,7 @@ electron.ipcRenderer.on('print', (event, message) => {
     print.textContent = message;   
   });
 ```
-Por último imprimimos la url donde está el chat, y un código qr para acceder al chat desde el móvil.
+Por último imprimimos la url donde está el chat, y un código qr para acceder al chat web escaneando dicho qr.
 ```node
   electron.ipcRenderer.on('ip', (event, message) => {
     console.log("Recibido: " + message);
@@ -198,12 +181,11 @@ Por último imprimimos la url donde está el chat, y un código qr para acceder 
             console.log("Imprimiendo codigo qr");
             qr.src = url;
         });
-
 });
 ```
 Y en el archivo ***index.js*** eso sería suficiente. 
 # Manual de usuario
-Sabemos que estas deseando chatear con otros potterheads, pero primero hay unos pasos a seguir:
+Sabemos que estas deseando chatear con otros potterheads y ver como ha quedado la app de electron, pero primero hay unos pasos a seguir:
 
 1. Lo primero que tienes que hacer para empezar a chatear es descargar la carpeta chat de mi repo: 
 
@@ -211,8 +193,8 @@ Sabemos que estas deseando chatear con otros potterheads, pero primero hay unos 
 
      * Si esta opción no funcionara...
 Dentro de mi repositorio en la [P4](https://github.com/Elenadr/2020-2021-LTAW-Practicas/tree/main/P4) tendrás que descargarte toda la carpeta aunque solo necesitamos la carpeta Homechat, las demás puedes borrarlas.
-2. Una vez que tengas la carpeta descargada, hay que descomprimirla. Ahora, abre un terminal, y metete en el path de la carpeta Homechat.  
-Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesarios para el correcto funcionamiento de esta práctica, y después la ejecución para que se lance electron.
+2. Una vez que tengas la carpeta descargada, hay que descomprimir. Después, abre un terminal, y metete en el path de la carpeta Homechat.  
+Una vez en el path, ejecuta para que se instalen todos los paquetes npm necesarios para el correcto funcionamiento de esta práctica, y después la línea para que se lance la app.
 >npm install  
 
 >npm start
@@ -222,19 +204,19 @@ Una vez en el path, ejecutar para que se instalen todos los paquetes npm necesar
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/arranque.gif)
 
-4. Y por acá un gif del funcionamiento general.  
+4. Y por acá un gif del funcionamiento general. Una vez arranada la app, desde el navegador se pueden abrir todas las pestañas de chat que quieras.  
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/funcionamin.gif)  
 
 
-5. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads...
+5. Te dejo por aquí un pantallazo de la app con una conversación entre potterheads y su habitual rivalidad de casas...
 
 
 ![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P4/wiki/chat.png) 
 
 
 
-Hasta aquí puedo leer ¡Espero que te guste la app! ¡Vuelve cuando quieras, encantados de chatear!
+Esto es todo en cuánto a funcionamiento. ¡Espero que te guste la app! ¡Vuelve cuando quieras, encantados de chatear!
 Hasta entonces...
 Travesura realizada.
 
@@ -253,17 +235,17 @@ En la parte del back, en cuando a información se da más información de la req
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/movilpc.png)
 
-Otra mejora ha sido empaquetar la app para mi SO, es decir para MAC, he dejado preparado el package-son para que con un par de comandos puedas empaquetarlo en tu sistema ya que con lo que pesa no es viable subir a github la app empaquetada.
-Si ejecutas estos dos comandos desde el path homechat en tu terminal ya estaría listo!
+Otra mejora ha sido empaquetar la app para mi SO, es decir para MAC, he dejado preparado el package.son para que con un par de comandos puedas empaquetarlo en tu sistema, ya que con lo que pesa no es viable subir a github la app empaquetada.
+Si ejecutas estos dos comandos en el path homechat en tu terminal ¡ya estaría listo! ¡aplicación empaquetada!
 ```node
 npm i electron-builder --save-dev 
 npm run dist
 ```
-Se creara en el directorio una carpeta dist  
+Se creara en el directorio una carpeta dist como esta...  
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/dist.png)  
 
-Dentro de la carpeta dist, mi programa empaquetado.  
+Dentro de la carpeta dist, mi programa empaquetado. Como estoy en un Mac se ha creado el .dmg , las aplicaciones que se instalan en mac, tienen esta extensión. Asi que ejecutando el dmg en mi portatil, se me instala la app de electron que he llamado my-magic-chat.  
 
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/dmg.png)
 
