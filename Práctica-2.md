@@ -437,7 +437,7 @@ Dentro de mi repositorio en la [P2](https://github.com/Elenadr/2020-2021-LTAW-Pr
 > 127.0.0.1:9000/
 5. ¡Tachaaaan! Bienvenido a Ollivander's, ¡La varita escoge al mago! 
 
-![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P2/wiki/tienda.gif)  
 
 Investiga tocando todos los botones que se te ocurran y ver a donde te llevan. 
 Un gif para que veas como va.
@@ -456,7 +456,7 @@ En la parte del front se han diseñado más producto. Se ha hecho una simplifica
 ## Back
 En la parte del back, el usuario se tiene que identificar con nombre y password.
 
-![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P1/wiki/recurso_invalido.gif)  
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P2/wiki/login.gif)  
 
 
 
