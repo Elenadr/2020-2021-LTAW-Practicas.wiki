@@ -458,7 +458,9 @@ En la parte del back, el usuario se tiene que identificar con nombre y password.
 
 
 
-Hasta aquí la aventura 2, nos seguimos leyendo en próximos capítulos.  
+Hasta aquí la aventura 2, nos seguimos leyendo en próximos capítulos.
+Debido al pococ tiempo en este cuatrimestre soy plenamente consciente que no funciona como debería, y la verdad es que me pesa porque le he dedicado muchas horas y cariño a la asignatura pero no he dado más de mí. 
+He intentado explicarlo todo lo mejor que he podido. Y con lo cabezona que soy aunque apruebe la asignatura, voy a pegarme con la práctica para que todos los mecanismos funcionen correctamente.  
 
 # Autor
 * [Elena María del Río](https://github.com/Elenadr)
