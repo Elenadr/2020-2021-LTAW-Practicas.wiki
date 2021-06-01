@@ -440,6 +440,8 @@ Dentro de mi repositorio en la [P2](https://github.com/Elenadr/2020-2021-LTAW-Pr
 ![](https://github.com/Elenadr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/main.png?raw=true)  
 
 Investiga tocando todos los botones que se te ocurran y ver a donde te llevan. 
+Un gif para que veas como va.
+![](https://raw.githubusercontent.com/Elenadr/2020-2021-LTAW-Practicas/main/P2/wiki/general.gif)
 ¡Esperamos que disfrutes mucha nuestra tienda! 
 ¡Entra cuando quieras!
 Hasta entonces...
@@ -459,7 +461,7 @@ En la parte del back, el usuario se tiene que identificar con nombre y password.
 
 
 Hasta aquí la aventura 2, nos seguimos leyendo en próximos capítulos.
-Debido al pococ tiempo en este cuatrimestre soy plenamente consciente que no funciona como debería, y la verdad es que me pesa porque le he dedicado muchas horas y cariño a la asignatura pero no he dado más de mí. 
+Debido al poco tiempo en este cuatrimestre soy plenamente consciente que aunque he implementado todos los mecanismos requeridos, no funcionan como deberían, y la verdad es que me pesa porque le he dedicado muchas horas y cariño a la asignatura pero no he dado más de mí. 
 He intentado explicarlo todo lo mejor que he podido. Y con lo cabezona que soy aunque apruebe la asignatura, voy a pegarme con la práctica para que todos los mecanismos funcionen correctamente.  
 
 # Autor
